@@ -97,3 +97,67 @@ Microsoft Excel was used to calculate six key performance indicators to understa
 - Investigate sales trends over time.
 
 Note: Currency is assumed to be USD. KPIs are based on recorded Orders data before any separate returns adjustment.
+
+## Detailed Excel Analysis
+
+Microsoft Excel was used to investigate sales performance, loss-making transactions, product categories, geographical regions and discount levels.
+
+### Key Findings
+
+- The highest individual sale generated $22,638.48 in revenue but made a loss of $1,811.08.
+- 1,871 sales records generated a loss, representing 18.72% of all records.
+- Loss-making records generated combined losses of $156,131.29.
+- Technology was the most profitable category, generating $145,454.95 in profit.
+- Furniture had the lowest category profit margin of 2.49%.
+- The West region generated the highest regional profit of $108,418.45.
+- Furniture sales in the Central region generated a combined loss of $2,871.05.
+- All 922 records with discounts of 50% or above generated a loss.
+
+### Discount Analysis
+
+| Discount Level | Profit | Profit Margin |
+|---|---:|---:|
+| No Discount | $320,987.60 | 29.51% |
+| Low Discount | $100,785.47 | 11.91% |
+| Medium Discount | -$38,310.58 | -15.99% |
+| High Discount | -$97,065.48 | -78.82% |
+
+Discount groups were defined as 0%, above 0% to below 30%, 30% to below 50%, and 50% or above.
+
+### Initial Business Recommendations
+
+- Review heavily discounted products and pricing strategies.
+- Investigate low-profit Furniture products.
+- Analyse Furniture performance in the Central region.
+- Identify successful products and sales strategies within Technology and the West region.
+
+### Excel Skills Used
+
+- Sorting and filtering
+- Multiple filter conditions
+- Top 10 filters
+- MAX and MIN
+- COUNTIF and SUMIF
+- SUBTOTAL
+- IFERROR
+- Category and regional analysis
+- Discount and profitability analysis
+- Business insights and recommendations
+
+### Analysis Limitations
+
+Currency is assumed to be USD. Results are based on recorded order lines before separate returns adjustments. Discount analysis identifies relationships with profitability but does not establish causation.
+
+## Project Status
+
+- [x] Project setup
+- [x] Data understanding
+- [x] Data cleaning and preparation
+- [x] Business KPI calculations
+- [x] Detailed Excel analysis
+- [ ] Pivot table analysis
+- [ ] Data visualisation
+- [ ] Excel dashboard
+- [ ] SQL analysis
+- [ ] Power BI dashboard
+- [ ] Final business recommendations

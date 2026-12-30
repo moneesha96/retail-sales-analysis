@@ -205,6 +205,60 @@ Excel pivot tables were used to analyse 9,994 sales records and identify busines
 
 Currency is assumed to be USD. Product rankings are grouped by product name. Analysis is based on recorded order data before separate returns adjustments. Observed patterns do not establish causation.
 
+## Excel Data Visualisation
+
+Created 11 Excel charts to communicate sales trends, profitability, category contributions and business performance.
+
+### Visualisations Created
+
+- Annual Sales Performance
+- Monthly Sales Trend
+- Annual Profit Trend
+- Profit by Category
+- Profit by Region
+- Top 5 Products by Profit
+- Sales Share by Category
+- Profit Share by Category
+- Profit by Discount Level
+- Profit Margin by Discount Level
+- Top 3 Loss-Making Products
+
+### Key Business Findings
+
+- Annual profit increased by approximately 88.60% between 2016 and 2019.
+- Technology contributed 50.79% of overall profit.
+- Furniture generated approximately 32.30% of total sales but only 6.44% of total profit.
+- West was the most profitable region.
+- The Canon imageCLASS 2200 Advanced Copier was the most profitable product by product name.
+- Discounts of 50% or above were associated with a negative profit margin of 78.82%.
+- All 922 sales records with discounts of 50% or above generated a loss.
+
+### Business Recommendations
+
+- Review furniture pricing and profitability.
+- Investigate heavily discounted products.
+- Identify successful products and regional sales strategies.
+- Prepare inventory ahead of the strong fourth-quarter sales period.
+
+### Excel Skills Demonstrated
+
+- Column charts
+- Line charts
+- Horizontal bar charts
+- Doughnut charts
+- Percentage contribution calculations
+- Absolute cell references
+- Positive and negative value visualisation
+- Chart formatting and design
+- Business insight communication
+
+### Analysis Limitations
+
+- Currency is assumed to be USD.
+- Product performance is grouped by product name.
+- Separate returns adjustments have not been applied.
+- Discount analysis identifies associations rather than proving causation.
+
 ## Project Status
 
 - [x] Project setup
@@ -213,7 +267,7 @@ Currency is assumed to be USD. Product rankings are grouped by product name. Ana
 - [x] Business KPI calculations
 - [x] Detailed Excel analysis
 - [x] Pivot table analysis
-- [ ] Data visualisation
+- [x] Data visualisation
 - [ ] Excel dashboard
 - [ ] SQL analysis
 - [ ] Power BI dashboard

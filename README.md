@@ -148,6 +148,63 @@ Discount groups were defined as 0%, above 0% to below 30%, 30% to below 50%, and
 
 Currency is assumed to be USD. Results are based on recorded order lines before separate returns adjustments. Discount analysis identifies relationships with profitability but does not establish causation.
 
+## Excel Pivot Table Analysis
+
+Excel pivot tables were used to analyse 9,994 sales records and identify business performance across categories, regions, products and time periods.
+
+### Analysis Performed
+
+- Category sales and profitability analysis
+- Regional sales and profitability analysis
+- Sub-category and individual product analysis
+- Monthly, quarterly and yearly sales analysis
+- Year-over-year sales and profit growth
+- Seasonal sales patterns
+
+### Annual Business Performance
+
+| Year | Total Sales | Total Profit |
+|---|---:|---:|
+| 2016 | $484,247.50 | $49,543.97 |
+| 2017 | $470,532.51 | $61,618.60 |
+| 2018 | $609,205.60 | $81,795.17 |
+| 2019 | $733,215.26 | $93,439.27 |
+
+### Key Findings
+
+- Technology generated the highest category profit.
+- Copiers generated the highest sub-category profit of $55,617.82.
+- Tables generated the largest sub-category loss of $17,725.48.
+- The Canon imageCLASS 2200 Advanced Copier was the most profitable product by product name.
+- The Cubify CubeX 3D Printer Double Head Print generated the largest product-level loss of $8,879.97.
+- Annual sales increased by approximately 51.41% between 2016 and 2019.
+- Profit increased every year.
+- Q4 generated the highest sales in all four years.
+- November 2019 generated the highest monthly sales.
+
+### Business Recommendations
+
+- Review pricing and discounts for loss-making products.
+- Investigate successful technology and copier products.
+- Review furniture profitability in the Central region.
+- Prepare inventory and staffing ahead of the fourth quarter.
+
+### Excel Skills Used
+
+- Pivot tables
+- Rows, Columns, Values and Filters
+- Hierarchical data analysis
+- Expanding and collapsing groups
+- Pivot table sorting and filtering
+- Conditional formatting
+- Date grouping
+- Year-over-year growth calculations
+- Business trend analysis
+
+### Analysis Limitations
+
+Currency is assumed to be USD. Product rankings are grouped by product name. Analysis is based on recorded order data before separate returns adjustments. Observed patterns do not establish causation.
+
 ## Project Status
 
 - [x] Project setup
@@ -155,7 +212,7 @@ Currency is assumed to be USD. Results are based on recorded order lines before 
 - [x] Data cleaning and preparation
 - [x] Business KPI calculations
 - [x] Detailed Excel analysis
-- [ ] Pivot table analysis
+- [x] Pivot table analysis
 - [ ] Data visualisation
 - [ ] Excel dashboard
 - [ ] SQL analysis

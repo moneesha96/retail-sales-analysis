@@ -259,6 +259,67 @@ Created 11 Excel charts to communicate sales trends, profitability, category con
 - Separate returns adjustments have not been applied.
 - Discount analysis identifies associations rather than proving causation.
 
+## Excel Dashboard
+
+Developed a partially interactive Excel dashboard to analyse Superstore's retail sales and profitability between 2016 and 2019.
+
+### Dashboard Features
+
+- Six formula-linked KPI cards
+- Five business performance charts
+- Region and Category slicers
+- Interactive sales and profit KPIs
+- Interactive monthly sales trend
+- Conditional formatting for negative profit
+- Business insights and recommendations
+
+### Key Performance Indicators
+
+| KPI | Overall Result |
+|---|---:|
+| Total Sales | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Profit Margin | 12.47% |
+| Total Orders | 5,009 |
+| Units Sold | 37,873 |
+| Average Order Value | $458.61 |
+
+### Key Business Findings
+
+- Q4 generated the highest sales in all four years.
+- Technology contributed 50.79% of overall profit.
+- Furniture had the lowest category profit margin at 2.49%.
+- West was the most profitable region.
+- Furniture in the Central region generated a loss of $2,871.05.
+- All 922 sales records with discounts of 50% or above generated a loss.
+
+### Business Recommendations
+
+- Prepare inventory and staffing ahead of Q4.
+- Investigate successful technology products and pricing strategies.
+- Review furniture pricing, costs and discounts.
+- Investigate heavy discount policies and their relationship with profitability.
+
+### Excel Skills Demonstrated
+
+- Data cleaning and validation
+- Excel tables and structured references
+- Business KPI calculations
+- Sorting and filtering
+- PivotTables and PivotCharts
+- Data visualisation
+- Dashboard design
+- Slicers and report connections
+- Conditional formatting
+- Dashboard testing
+- Business insight generation
+
+### Dashboard Limitations
+
+The Region and Category slicers control Filtered Sales, Filtered Profit and the Monthly Sales Trend. The remaining KPIs, charts and recommendations represent the complete dataset.
+
+Currency is assumed to be USD. Results are based on recorded order lines before any separate returns adjustment. The discount analysis identifies associations rather than proving causation.
+
 ## Project Status
 
 - [x] Project setup
@@ -266,9 +327,9 @@ Created 11 Excel charts to communicate sales trends, profitability, category con
 - [x] Data cleaning and preparation
 - [x] Business KPI calculations
 - [x] Detailed Excel analysis
-- [x] Pivot table analysis
+- [x] PivotTable analysis
 - [x] Data visualisation
-- [ ] Excel dashboard
+- [x] Excel dashboard
 - [ ] SQL analysis
 - [ ] Power BI dashboard
 - [ ] Final business recommendations

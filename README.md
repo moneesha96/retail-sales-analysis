@@ -385,6 +385,150 @@ After the correction, all 9,994 records were preserved, with 11 NULL postal code
 
 Continue developing SQL skills through filtering, sorting, aggregation, grouping and joining tables to answer more detailed business questions.
 
+
+## SQL Data Retrieval and Business Exploration
+
+Following the successful setup of the PostgreSQL
+database, I used SQL to explore the Superstore
+dataset and retrieve relevant business information.
+
+### Tools Used
+
+- PostgreSQL
+- pgAdmin
+- Microsoft Excel
+- GitHub
+
+### Data Quality Verification
+
+I completed a consolidated data quality audit
+to compare the PostgreSQL database against
+the original Excel analysis.
+
+All 15 consolidated audit checks matched
+the expected results.
+
+| Data Quality Check | Result |
+|---|---:|
+| Total Records | 9,994 |
+| Total Columns | 21 |
+| Unique Row IDs | 9,994 |
+| Duplicate Row IDs | 0 |
+| Unique Orders | 5,009 |
+| Unique Customers | 793 |
+| Missing Postal Codes | 11 |
+| Missing Sales | 0 |
+| Missing Profit | 0 |
+| Invalid Shipping Dates | 0 |
+
+### Business KPI Reconciliation
+
+| KPI | Result |
+|---|---:|
+| Total Sales | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Units Sold | 37,873 |
+| Total Orders | 5,009 |
+| Profit Margin | 12.47% |
+| Average Order Value | $458.61 |
+
+The SQL results matched the previously
+calculated Excel business KPIs.
+
+### SQL Data Exploration
+
+I explored the dataset using SQL queries to:
+
+- Retrieve specific business information.
+- Identify unique product categories.
+- Identify geographical regions.
+- Explore customer segments.
+- Identify unique shipping methods.
+- Count unique orders and customers.
+- Retrieve top-performing sales records.
+- Investigate loss-making sales records.
+- Retrieve smaller sections of the dataset.
+- Create readable business column headings.
+
+### Calculated Business Metrics
+
+I created calculated columns in SQL to analyse:
+
+- Profit margin
+- Sales per unit
+- Profit per unit
+- Discount percentage
+- Implied cost
+- Shipping duration
+
+These calculations helped me explore
+profitability, pricing and operational performance.
+
+### Key Business Findings
+
+- The dataset contains 9,994 sales records
+  representing 5,009 unique orders.
+
+- Superstore serves 793 unique customers
+  across three customer segments.
+
+- The business operates across four geographical
+  regions and three main product categories.
+
+- The highest individual sale generated
+  $22,638.48 in revenue but recorded
+  a loss of $1,811.08.
+
+- Revenue alone is not a reliable measure
+  of business profitability.
+
+### SQL Skills Demonstrated
+
+- SELECT and FROM
+- DISTINCT
+- COUNT and COUNT(DISTINCT)
+- ORDER BY
+- ASC and DESC
+- LIMIT and OFFSET
+- Column aliases using AS
+- Mathematical calculations
+- ROUND
+- NULLIF
+- Date calculations
+- Business data interpretation
+
+### SQL Script
+
+The SQL queries for this stage are organised
+in the local project file:
+
+`05_data_retrieval.sql`
+
+### Analysis Limitations
+
+- Each sales record represents an order line
+  rather than necessarily a complete order.
+
+- Implied cost is calculated from sales minus
+  reported profit and is not a separately
+  recorded accounting cost.
+
+- Shipping duration represents the time
+  between ordering and dispatch, not delivery.
+
+- Currency is assumed to be USD.
+
+- Results are calculated before any separate
+  returns adjustment.
+
+### Next Steps
+
+The next stage will focus on SQL filtering
+and sorting to investigate specific business
+conditions and performance patterns.
+
+
+
 ## Project Status
 
 - [x] Project setup
@@ -394,10 +538,16 @@ Continue developing SQL skills through filtering, sorting, aggregation, grouping
 - [x] Detailed Excel analysis
 - [x] Excel PivotTable analysis
 - [x] Excel data visualisation
-- [x] Excel dashboard
+- [x] Interactive Excel dashboard
 - [x] SQL database setup and data import
 - [x] Initial SQL data cleaning
-- [ ] Final SQL data quality verification
-- [ ] Detailed SQL business analysis
+- [x] Final SQL data quality verification
+- [x] SQL fundamentals and data retrieval
+- [ ] SQL filtering and sorting
+- [ ] SQL aggregation and business KPIs
+- [ ] SQL grouping and business analysis
+- [ ] SQL joins and conditional analysis
+- [ ] Final SQL business recommendations
 - [ ] Power BI dashboard
 - [ ] Final business recommendations
+- [ ] Final portfolio preparation

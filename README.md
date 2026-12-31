@@ -320,16 +320,84 @@ The Region and Category slicers control Filtered Sales, Filtered Profit and the 
 
 Currency is assumed to be USD. Results are based on recorded order lines before any separate returns adjustment. The discount analysis identifies associations rather than proving causation.
 
+## SQL Database Setup and Data Validation
+
+### Tools Used
+
+- PostgreSQL
+- pgAdmin
+- Microsoft Excel
+- CSV
+
+### Database Setup
+
+- Created a PostgreSQL database named `superstore`.
+- Created an orders table containing 21 columns.
+- Assigned appropriate data types to each column.
+- Used Row ID as the primary key.
+- Exported the cleaned Excel dataset to CSV.
+- Imported 9,994 sales records into PostgreSQL.
+
+### SQL Data Cleaning
+
+During the CSV import, 11 missing postal codes were stored as empty strings instead of NULL values.
+
+I investigated the issue using SQL and corrected the affected records using an UPDATE statement with a WHERE condition.
+
+After the correction, all 9,994 records were preserved, with 11 NULL postal codes and no empty postal codes.
+
+### Data Quality Checks
+
+- Record and column counts
+- Duplicate Row IDs
+- Unique orders and customers
+- Missing values
+- Order and shipping dates
+- Numeric value validation
+- Business KPI reconciliation with Excel
+
+### SQL Skills Practised
+
+- CREATE TABLE
+- SELECT and FROM
+- DISTINCT
+- LIMIT
+- AS aliases
+- COUNT, SUM, MIN and MAX
+- ROUND
+- UPDATE and SET
+- WHERE
+- IS NULL
+- ORDER BY
+- Calculated columns
+
+### SQL Scripts Developed
+
+| File | Purpose |
+|---|---|
+| 00_sql_fundamentals.sql | SQL fundamentals and practice |
+| 01_database_setup.sql | Database and table creation |
+| 02_data_import_validation.sql | Import validation and data cleaning |
+| 03_data_quality_audit.sql | SQL data quality checks |
+| 04_first_business_queries.sql | Initial business queries |
+
+### Next Steps
+
+Continue developing SQL skills through filtering, sorting, aggregation, grouping and joining tables to answer more detailed business questions.
+
 ## Project Status
 
 - [x] Project setup
-- [x] Data understanding
+- [x] Dataset understanding
 - [x] Data cleaning and preparation
 - [x] Business KPI calculations
 - [x] Detailed Excel analysis
-- [x] PivotTable analysis
-- [x] Data visualisation
+- [x] Excel PivotTable analysis
+- [x] Excel data visualisation
 - [x] Excel dashboard
-- [ ] SQL analysis
+- [x] SQL database setup and data import
+- [x] Initial SQL data cleaning
+- [ ] Final SQL data quality verification
+- [ ] Detailed SQL business analysis
 - [ ] Power BI dashboard
 - [ ] Final business recommendations

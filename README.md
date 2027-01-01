@@ -583,6 +583,75 @@ Complete final SQL business recommendations
 and prepare the Power BI dashboard.
 
 
+## Final SQL Business Analysis and Recommendations
+
+I completed a detailed business analysis using
+PostgreSQL and pgAdmin.
+
+The SQL results were compared with the Excel
+analysis to verify consistency.
+
+### Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Total Sales | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Profit Margin | 12.47% |
+| Total Orders | 5,009 |
+| Unique Customers | 793 |
+| Units Sold | 37,873 |
+| Average Order Value | $458.61 |
+
+### Key Findings
+
+- Technology generated the highest category profit.
+- Furniture had a profit margin of only 2.49%.
+- West generated the highest regional profit.
+- Central Furniture generated a loss of $2,871.05.
+- Tables, Bookcases and Supplies generated losses.
+- Discounts of 50% or more were associated with
+  significant losses.
+- Q4 generated the highest sales in every year.
+- Annual sales and profit were highest in 2019.
+
+### Business Recommendations
+
+1. Review Furniture pricing, costs and discounts.
+2. Investigate heavy discount policies.
+3. Improve profitability in Central Furniture.
+4. Support high-performing Technology products.
+5. Prepare inventory and staffing for Q4 demand.
+
+### SQL Skills Demonstrated
+
+- Data cleaning and validation
+- Data retrieval and filtering
+- Sorting and comparison operators
+- Aggregation and business KPI calculations
+- GROUP BY and HAVING
+- INNER JOIN and LEFT JOIN
+- Basic CTEs and CASE WHEN
+- Date-based business analysis
+
+### Final SQL Script
+
+08_final_business_analysis.sql
+
+### Limitations
+
+Currency is assumed to be USD.
+The analysis covers historical data from 2016-2019.
+Results are before separate returns adjustments.
+Discount analysis shows association, not causation.
+JOIN practice used illustrative records and
+summaries derived from the orders table.
+
+### Next Steps
+
+Develop a Power BI dashboard to communicate
+the business findings through visual reporting.
+
 
 
 ## Project Status
@@ -603,7 +672,7 @@ and prepare the Power BI dashboard.
 - [x] SQL aggregation and business KPIs
 - [x] SQL grouping and business analysis
 - [x] SQL joins and conditional analysis
-- [ ] Final SQL business recommendations
+- [x] Final SQL business recommendations
 - [ ] Power BI dashboard
 - [ ] Final business recommendations
 - [ ] Final portfolio preparation

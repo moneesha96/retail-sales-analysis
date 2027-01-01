@@ -528,6 +528,62 @@ and sorting to investigate specific business
 conditions and performance patterns.
 
 
+## SQL Business Analysis
+
+I used PostgreSQL to analyse sales,
+profitability and business performance.
+
+### Analysis Performed
+
+- Calculated business KPIs.
+- Analysed sales and profit by category.
+- Compared regional performance.
+- Investigated customer segments.
+- Identified loss-making sub-categories.
+- Practised INNER JOIN and LEFT JOIN.
+- Classified sales and discount levels.
+
+### Key Business Findings
+
+- Total sales were $2,297,200.86.
+- Total profit was $286,397.02.
+- Overall profit margin was 12.47%.
+- Technology generated the highest category profit.
+- Furniture had the lowest category profit margin.
+- West generated the highest regional profit.
+- Central Furniture generated a loss of $2,871.05.
+- Discounts of 50% or more were associated
+  with significant losses.
+
+### SQL Skills Demonstrated
+
+- SUM, COUNT, AVG, MIN and MAX
+- COUNT(DISTINCT)
+- ROUND and NULLIF
+- GROUP BY and HAVING
+- INNER JOIN and LEFT JOIN
+- Basic Common Table Expressions (CTEs)
+- CASE WHEN
+
+### SQL Script
+
+`07_advanced_sql_analysis.sql`
+
+### Limitations
+
+Currency is assumed to be USD.
+The dataset contains individual order line items.
+Results are before separate returns adjustments.
+JOIN practice uses illustrative records and
+summaries derived from the orders table.
+
+### Next Steps
+
+Complete final SQL business recommendations
+and prepare the Power BI dashboard.
+
+
+
 
 ## Project Status
 
@@ -543,10 +599,10 @@ conditions and performance patterns.
 - [x] Initial SQL data cleaning
 - [x] Final SQL data quality verification
 - [x] SQL fundamentals and data retrieval
-- [ ] SQL filtering and sorting
-- [ ] SQL aggregation and business KPIs
-- [ ] SQL grouping and business analysis
-- [ ] SQL joins and conditional analysis
+- [x] SQL filtering and sorting
+- [x] SQL aggregation and business KPIs
+- [x] SQL grouping and business analysis
+- [x] SQL joins and conditional analysis
 - [ ] Final SQL business recommendations
 - [ ] Power BI dashboard
 - [ ] Final business recommendations
